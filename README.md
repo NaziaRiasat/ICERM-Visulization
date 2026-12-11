@@ -1,1 +1,1 @@
-# ICERM-Visulization
+# ICERM-Visualization
